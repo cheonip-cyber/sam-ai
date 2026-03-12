@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #eef3fb; margin: 0; }
+.container { max-width: 980px; margin: 24px auto; padding: 0 16px 40px; }
+.panel { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.drop-zone { border: 2px dashed #3f6fb7; border-radius: 10px; padding: 24px; display: block; text-align: center; color: #24487f; cursor: pointer; margin-bottom: 10px; }
+.drop-zone.drag { background: #e3edff; }
+button { padding: 8px 12px; border-radius: 8px; border: 0; background: #285aa3; color: #fff; cursor: pointer; }
+pre { white-space: pre-wrap; background: #f5f8ff; padding: 10px; border-radius: 8px; }
+.frame { border: 1px solid #d6e1f7; border-radius: 10px; margin-bottom: 10px; padding: 10px; }
+.frame input, .frame textarea, .frame select { width: 100%; margin-top: 4px; margin-bottom: 8px; }
+.assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+.assets img { width: 100%; border-radius: 8px; border: 1px solid #d8deea; }

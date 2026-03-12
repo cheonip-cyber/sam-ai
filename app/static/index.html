@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>교육용 사례 영상 자동화 시스템</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>교육용 사례 영상 자동화 시스템</h1>
+
+    <section class="panel">
+      <h2>1) PDF 업로드</h2>
+      <label id="dropZone" class="drop-zone">
+        <input id="fileInput" type="file" accept=".pdf" hidden />
+        <span>PDF 파일을 드래그앤드롭하거나 클릭해서 업로드</span>
+      </label>
+      <button id="analyzeBtn">분석 시작</button>
+      <pre id="metaOutput"></pre>
+    </section>
+
+    <section class="panel">
+      <h2>2) 시나리오</h2>
+      <pre id="scenarioOutput"></pre>
+    </section>
+
+    <section class="panel">
+      <h2>3) 스토리보드 편집</h2>
+      <div id="frames"></div>
+      <button id="refreshPromptBtn">편집 반영 후 화면 프롬프트 재생성</button>
+    </section>
+
+    <section class="panel">
+      <h2>4) PDF 추출 시각자료</h2>
+      <div id="assets" class="assets"></div>
+    </section>
+
+    <section class="panel">
+      <h2>5) MP4 내보내기</h2>
+      <button id="exportBtn">MP4 생성</button>
+      <div id="videoOutput"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
